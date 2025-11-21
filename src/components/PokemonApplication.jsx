@@ -18,7 +18,7 @@ const PokemonApplication = () => {
 
     return(
         <>
-        <select 
+        <select style={{ textTransform: "capitalize" }}
         name="pokemons" 
         id="pokemons"
         onChange={(event) => setSelectedPokemon(event.target.value)}

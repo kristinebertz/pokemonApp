@@ -47,7 +47,7 @@ button {
   transition: border-color 0.25s;
 }
 button:hover {
-  border-color: #646cff;
+  border-color: #f53a88;
 }
 button:focus,
 button:focus-visible {
@@ -65,4 +65,24 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+}
+
+select {
+  padding: 4px;
+  font-size: 14px;
+  border-radius: 8px;
+  
+}
+
+select:hover {
+  border-color: #f53a88;
+}
+
+.pokemonImg {
+  height: 200px;
+  width: auto;
+}
+
+.pokemondata {
+  text-transform: capitalize;
 }

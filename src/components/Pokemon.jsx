@@ -14,17 +14,17 @@ const Pokemon = ({ selectedPokemon }) => {
     }, [selectedPokemon])
 
     return(
-        <>
+        <div className="pokemondata">
         <h3>{pokemonData.name}</h3>
         <p><img 
             src={pokemonData.sprites?.front_default}
             alt={pokemonData.name}
             className="pokemonImg" /></p>
         <p><strong>Type:</strong> {pokemonData.types?.map(t => t.type.name).join(", ")}</p>
-        <p><strong>Height:</strong> {pokemonData.height}</p>
-        <p><strong>Weight:</strong> {pokemonData.weight}</p>
+        <p><strong>Height:</strong> {pokemonData.height} dm</p>
+        <p><strong>Weight:</strong> {pokemonData.weight} hg</p>
         <p><strong>Abilities:</strong> {pokemonData.abilities?.map(a => a.ability.name).join(", ")}</p>
-        </>
+        </div>
     )
 } 
 
