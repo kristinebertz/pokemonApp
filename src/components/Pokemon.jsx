@@ -21,8 +21,8 @@ const Pokemon = ({ selectedPokemon }) => {
             alt={pokemonData.name}
             className="pokemonImg" /></p>
         <p><strong>Type:</strong> {pokemonData.types?.map(t => t.type.name).join(", ")}</p>
-        <p><strong>Height:</strong> {pokemonData.height} dm</p>
-        <p><strong>Weight:</strong> {pokemonData.weight} hg</p>
+        <p><strong>Height:</strong> {pokemonData.height} decimeter</p>
+        <p><strong>Weight:</strong> {pokemonData.weight} hectogram</p>
         <p><strong>Abilities:</strong> {pokemonData.abilities?.map(a => a.ability.name).join(", ")}</p>
         </div>
     )
